@@ -1,0 +1,22 @@
+{
+  "starting_nav": 1000,
+  "starting_cash": 100,
+  "net_external_cashflow": 50,
+  "actual_ending_cash": 78,
+  "trades": [
+    {
+      "id": "S",
+      "asset": "A",
+      "side": "sell",
+      "notional": 200,
+      "fee": 1
+    },
+    {
+      "id": "B",
+      "asset": "B",
+      "side": "buy",
+      "notional": 270,
+      "fee": 1
+    }
+  ]
+}

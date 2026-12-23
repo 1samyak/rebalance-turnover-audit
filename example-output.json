@@ -1,0 +1,26 @@
+{
+  "actual_ending_cash": "78",
+  "cash_reconciles": true,
+  "cash_residual": "0",
+  "ending_cash_negative": false,
+  "expected_ending_cash": "78",
+  "fees": "2",
+  "gross_buys": "270",
+  "gross_sells": "200",
+  "gross_trade_notional": "470",
+  "gross_turnover_over_start_nav": "0.47",
+  "half_gross_turnover_over_start_nav": "0.235",
+  "lesser_side_turnover_over_start_nav": "0.2",
+  "per_asset": {
+    "A": {
+      "buys": "0",
+      "fees": "1",
+      "sells": "200"
+    },
+    "B": {
+      "buys": "270",
+      "fees": "1",
+      "sells": "0"
+    }
+  }
+}
